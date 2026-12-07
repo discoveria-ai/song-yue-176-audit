@@ -1,0 +1,33 @@
+{
+  "paper": "arXiv:2612.03693 (Zhao Song, Song Yue, Bounded Gaps Between Primes: An Upper Bound of 176)",
+  "tex_bundle_sha256": "e5ad4758f47ff25f7e5785b2f1a0d23b9672af69fd43bb150ad061bdadde3b20",
+  "tex_file_count": 21,
+  "method": "python-flint (Arb) 128-bit ball arithmetic, exact fmpq_poly W weights, 4th-order directed integer Dickman grid (2^-96)",
+  "status": "CERTIFIED_ARB_128",
+  "dickman_10_caps": {
+    "caps": [140306, 141720, 141724, 177528, 177542, 179967, 186253, 186491, 196608, 246256],
+    "positive_atoms": 2403641,
+    "paper_positive_atoms": 2403641,
+    "zero_atoms": 1528139,
+    "paper_zero_atoms": 1528139,
+    "indeterminate_atoms": 0
+  },
+  "norm_I38_over_hZ38": {
+    "slices_completed": "50/50",
+    "terms_covered": "1150/1150 (5 caps x 230 partitions)",
+    "total_convolutions": 2270,
+    "wall_time_3_workers_approx_min": 110,
+    "per_cap": {
+      "141720": "1.8169575892796685245e-11 +/- 1.23e-31",
+      "177528": "1.2820195819625718621e-11 +/- 1.50e-31",
+      "186253": "9.0819161049400657272e-13 +/- 3.19e-33",
+      "196608": "1.8975779831737154291e-12 +/- 5.46e-34",
+      "246256": "1.4191054674534705207e-11 +/- 4.05e-31"
+    },
+    "computed_ball": "4.798659598062483107549320e-11 +/- 3.49e-36",
+    "published_enclosure": "[4.7986595980624831e-11, 4.7986595980624888e-11]",
+    "midpoint_inside_published_enclosure": true,
+    "relative_distance_to_center": "5.9234e-16 +/- 2.64e-21",
+    "matching_significant_digits": 22
+  }
+}

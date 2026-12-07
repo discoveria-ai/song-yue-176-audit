@@ -1,0 +1,142 @@
+{
+  "total_elapsed_s": 89.67,
+  "all_exact_checks_passed": true,
+  "layer1_exact_checks": [
+    {
+      "label": "V0b_admissible_38_tuple",
+      "ok": true,
+      "elapsed_s": 0.2,
+      "tail": "admissible (p <= k) and claims match: True\nworst-interval ratio p/d = 1.0000000593568652  margin = 5.935686520237433e-08\nclaimed lower bound 1.000000059356864 holds: True\nabsolute gap num-den = 5.4454761134e-08"
+    },
+    {
+      "label": "V2_exact_final_assembly",
+      "ok": true,
+      "elapsed_s": 0.19,
+      "tail": "i=4 N=0.917414925469108522 floor=True N>=stated=True D_recomputed==stated==table=True  ratio-1=9.675976e-07\ni=5 N=0.917413077334914173 floor=True N>=stated=True D_recomputed==stated==table=True  ratio-1=5.935687e-08\nmin ratio at i=5: ratio-1 = 5.935686520237433e-08; > claim 5.935686400000000e-08: True\nALL CHECKS: OK"
+    },
+    {
+      "label": "T5_layer2_exact_reassembly",
+      "ok": true,
+      "elapsed_s": 0.2,
+      "tail": "  i=5: N=0.917413077334914173 D=0.917413022880153 N/D-1=5.935686520e-08\n  min = 5.935686520e-08 ; papier : 5.9356864e-08 ; strict > : True\n\nTOUT CONFORME (exact aux entiers imprim\u00e9s) : True"
+    },
+    {
+      "label": "V8_33443_width_cells",
+      "ok": true,
+      "elapsed_s": 4.21,
+      "tail": "F/E order 3, elementary alternative fails: min 2(a-1e-8)-.5-16w-6d = 5001559/50000000 = 0.1000311800 at F n=659; claim >= 5001559/50000000 -> True\nL orders 1,2: 16d<=1-56w-4s0 and t<=2299/4375 on all 3936 positive cells -> OK\nL order-3 moving-row coverage: {'L(.26742) table': 617, 'L(13371/50000) local ok': 23, 'L(34/125) local ok': 632, 'L(11/40) local ok': 627, 'L(27779/100000) local ok': 621}\nL(.26742) order 3: width <= .5323-z (z<=.53185) / <= .0001 on 640 cells -> [(False, 606, 0.5303481, 2000), (False, 607, 0.5303981, 2000), (False, 608, 0.5304481, 2000), (False, 609, 0.5304981, 2000), (False, 610, 0.5305481, 1939)]"
+    },
+    {
+      "label": "T5_layer3_dyadic_inventory",
+      "ok": true,
+      "elapsed_s": 0.2,
+      "tail": "cap 246256 : cap*h = 0.658172929 ; cap*Delta (physique) = 0.172769670\nn = N-38 = 393178 ; r_max outer 393177 = n-1 : True\nsignatures : 22 ; somme(e)-|sigma| max : 7\ntermes de scission (sigma,alpha) : 75 (papier : 75) ; paires (tau,e) : 52 (papier : 52) ; tau distincts : 22 (papier : 22) ; exposants e : [0, 2, 3, 4, 5, 6, 7, 8] (papier 0,2..8)"
+    },
+    {
+      "label": "V1_arb128_kappa",
+      "ok": true,
+      "elapsed_s": 83.89,
+      "tail": "B (mpmath 40 dps): 0.000093307088324061199165920987045272623537   closed-form check max|dH| = 3.12e-41   [78.9 s]\nB - A (rel): -2.0841574775066725e-36\nC (scipy 4D direct): 9.33070883240606e-05 +- 1.4e-11   [2.8 s]\nC - A (rel): -6.463066697376842e-15"
+    }
+  ],
+  "layer2_dickman_calibration": {
+    "M_grid": 1024,
+    "I_38_over_N_plain": {
+      "calc": 4.7492501199274244e-11,
+      "pub": 4.7986596e-11,
+      "rel_err_pct": -1.03
+    },
+    "J_0_over_I_38": {
+      "calc": 3.760902,
+      "pub": 3.7614618,
+      "rel_err_pct": -0.015
+    },
+    "J_plus_over_I_38": {
+      "calc": 0.0270014,
+      "pub": 0.026929,
+      "rel_err_pct": 0.269
+    },
+    "T_step_over_I_38": {
+      "calc": 0.0352136,
+      "pub": 0.0345864,
+      "rel_err_pct": 1.814
+    },
+    "q_star_step": {
+      "calc": 0.994165,
+      "pub": 0.9942945,
+      "diff": -0.0001295
+    },
+    "d_o": {
+      "calc": 0.0028514,
+      "pub": 0.0028586,
+      "rel_err_pct": -0.254
+    },
+    "d_prime": {
+      "calc": 0.0022139,
+      "pub": 0.0022212,
+      "rel_err_pct": -0.328
+    },
+    "inner_f": {
+      "f_1": {
+        "calc": 0.0032921,
+        "pub": 0.003164,
+        "ratio": 1.0405
+      },
+      "f_10": {
+        "calc": 0.01495,
+        "pub": 0.0147633,
+        "ratio": 1.0126
+      },
+      "f_26": {
+        "calc": 0.0327397,
+        "pub": 0.0324562,
+        "ratio": 1.0087
+      }
+    }
+  },
+  "layer2_upper_band_audit": {
+    "counterfactual_J5_attribution": {
+      "baseline_J5_exact": 0.00557949,
+      "upper_fraction_j26_pct": 99.27,
+      "eliminate_Balanced_B_via_E": {
+        "J5": 0.0056654,
+        "delta_J5": 8.591e-05,
+        "C5_26": 0.064728
+      },
+      "eliminate_E_and_B_via_F": {
+        "J5": 0.0057508,
+        "delta_J5": 0.00017131,
+        "C5_26": 0.060722
+      },
+      "zero_all_upper_band_cost_ceiling": {
+        "J5": 0.00933421,
+        "delta_J5": 0.00375472
+      }
+    },
+    "moving_rows_31_calibration": {
+      "row_count": 31,
+      "binding_row_1based": 20,
+      "computed_power": -6.3889e-06,
+      "published_exact": -6.3889e-06,
+      "exact_match": true
+    },
+    "Lb_hard_wall_L2697": {
+      "a": 0.4284,
+      "M_exact": 0.1103,
+      "t_hard_cap": 0.532036
+    },
+    "Forward_E_prime_refutation_at_d_64e6": {
+      "params": {
+        "t": 0.534,
+        "a": 0.4361,
+        "I": 0.3691,
+        "d": 6.4e-05
+      },
+      "L2650_margin_2d_lt_I_m025_m7w": -2.8e-05,
+      "L2655_margin_5a_m15_m40w_over16_gt_d": -3.275e-05,
+      "L2016_a_upper_bound": 0.4362,
+      "t_max_feasible_at_d_64e6": 0.5339988,
+      "verdict": "INFEASIBLE_AT_SY_WIDTH"
+    }
+  }
+}

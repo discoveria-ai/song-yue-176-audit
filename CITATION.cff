@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "song-yue-176-audit: Independent Verification and k=37 Obstruction Audit of arXiv:2612.03693 (H1 <= 176)"
+message: "If you use this audit code or its numerical/Arb verification results, please cite this repository."
+type: software
+authors:
+  - family-names: "Olivier"
+    given-names: "Antoine"
+    orcid: "https://orcid.org/0009-0009-9710-3682"
+    affiliation: "DiscoverIA (Independent Researcher)"
+repository-code: "https://github.com/discoveria-ai/song-yue-176-audit"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-07"
+keywords:
+  - prime gaps
+  - bounded gaps between primes
+  - Maynard-Tao sieve
+  - interval arithmetic
+  - analytic number theory
+  - arXiv:2612.03693

@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+data/
+tex-arxiv-2612.03693/
+*.pkl
+*.npy
+*.tar.gz
