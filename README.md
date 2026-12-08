@@ -55,6 +55,7 @@ pytest -v
 | Upper-band `J_5` and 31-row table | `CERTIFIED_EXACT` | `J_5 = 0.00557949`, row 19 exact | `audit_sieve/upper_band_audit.py` |
 | `k = 37`, `H_1 <= 168`, inside `D^(3)` | `OBSTRUCTED_NUMERICAL` | `0.9935` real; `0.9981 < 1` at `C_5 = 0` | `audit_sieve/optimize_k38_and_k37_wall.py` |
 | `k = 38` co-optimized `F_38*` | `FAST_NUMERICAL` | `+0.00101` raw conservative, `-14.8%` `T_26` | `audit_sieve/optimize_k38_and_k37_wall.py` |
+| `k = 38` dyadic `F_38**` (**zero `G_h`**) | `INTERVAL_NUMERICAL_M4096` | `5/5` deletion cases pass raw (`min 1.0001150`, `1,937×` SY margin) | `audit_sieve/certify_f38_zero_gh.py` |
 
 ### What Remains Unverified in `arXiv:2612.03693`
 
@@ -69,6 +70,12 @@ Re-run the 1,452-variable `k = 38` and `k = 37` optimization suite, taking ~2.5 
 
 ```bash
 python -m audit_sieve.optimize_k38_and_k37_wall --tex-dir data/tex-arxiv-2612.03693 --out results/k38_and_k37_wall_summary.json
+```
+
+Re-run the 24-bit dyadic `F_38**` zero-`G_h` 5-case certification (`M = 1024, 2048, 4096`, taking ~3 min on CPU; precomputed artifacts live in [results/F38_zero_gh_dyadic.json](results/F38_zero_gh_dyadic.json) and [results/cert_f38_zero_gh_summary.json](results/cert_f38_zero_gh_summary.json)):
+
+```bash
+python -m audit_sieve.certify_f38_zero_gh --tex-dir data/tex-arxiv-2612.03693 --load-dyadic results/F38_zero_gh_dyadic.json
 ```
 
 Re-run the full 128-bit Arb certification of `I_38`, taking ~1 h 50 min on 3 CPU workers. Precomputed output lives in [results/norm_I38_arb128_summary.json](results/norm_I38_arb128_summary.json).

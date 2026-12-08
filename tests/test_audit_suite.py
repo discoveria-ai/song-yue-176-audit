@@ -73,3 +73,23 @@ def test_tex_backed_audits_and_gradient():
     vm, _ = obj(z0 - 1e-6 * d)
     an = float(np.dot(g0, d))
     assert abs((vp - vm) / 2e-6 - an) / max(1e-12, abs(an)) < 1e-5
+
+
+def test_f38_zero_gh_dyadic_artifact_and_summary():
+    import json
+    from audit_sieve.certify_f38_zero_gh import load_dyadic_json
+
+    dyad_path = ROOT / "results" / "F38_zero_gh_dyadic.json"
+    sum_path = ROOT / "results" / "cert_f38_zero_gh_summary.json"
+    assert dyad_path.is_file() and sum_path.is_file()
+
+    arr = load_dyadic_json(dyad_path)
+    assert arr.shape == (3, 22, 22)
+    assert int(np.count_nonzero(arr)) == 1452
+
+    summary = json.loads(sum_path.read_text(encoding="utf-8"))
+    top = summary["summary_top_grid"]
+    assert top["M"] == 4096
+    assert top["all_5_cases_pass_raw"] is True
+    assert top["min_margin_raw"] > 1e-4
+    assert top["ratio_raw_vs_SY"] > 1500.0
